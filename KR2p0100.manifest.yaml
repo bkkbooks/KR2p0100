@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0100_001.yaml, hash: 'sha256:8a5245cc8422d1b5807131f18a5216fe6ee8887ceab4b9362b67d3dfe7eeb04f'}
+  - {seq: 1, filename: KR2p0100_001.yaml, hash: 'sha256:9191e1d57097d5e9b002463a1396c77d45b80cc63514c4fbd81b543cbb37711d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0100_001.markers.yaml, hash: 'sha256:8d32548957ea1de083209b43dfa08e1d3b6a65e307aa4dcfcd45e4cf70b34389'}
+  - {seq: 1, role: markers, filename: assets/KR2p0100_001.markers.yaml, hash: 'sha256:1266993fc65be8222828968d543af809ea5091988af2f679025b901cdb98bb15'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,7 +30,4 @@ table_of_contents:
   label: 武威漢代醫簡木牘
   type: section
   level: 1
-hash: sha256:590156268b65d0f0a808b4fd65185573462f6779dadf66d5252426645287c12f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7db52ce7c6486078cfed4f1b67c7f1d1d14fd946221ef107382cbb5aa08b02d1
